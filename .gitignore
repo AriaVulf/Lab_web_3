@@ -1,0 +1,13 @@
+# зависимости и сборка (самое тяжёлое, в репозиторий не нужно)
+node_modules
+.next
+out
+coverage
+*.tsbuildinfo
+
+# секреты и локальные настройки
+.env*.local
+
+# мусор системы
+.DS_Store
+Thumbs.db
